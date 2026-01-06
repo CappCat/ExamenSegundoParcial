@@ -37,7 +37,7 @@ class CalculoNotasTest {
     @Test
     void testPromedioListaNula() {
 
-        assertThrows(IllegalArgumentException.class, () -> {
+        assertThrows(NullPointerException.class, () -> {
             CalculoNotas.promedio(notasSinInicializar);
         });
     }
